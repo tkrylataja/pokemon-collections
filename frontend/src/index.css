@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg:           #080b14;
+  --color-surface:      transparent;
+  --color-border:       rgba(255, 255, 255, 0.12);
+  --color-border-dim:   rgba(255, 255, 255, 0.07);
+  --color-accent:       #FFCB05;
+  --color-accent-mid:   rgba(255, 203, 5, 0.5);
+  --color-accent-low:   rgba(255, 203, 5, 0.08);
+  --color-text:         #ffffff;
+  --color-text-muted:   rgba(255, 255, 255, 0.35);
+  --color-text-dim:     rgba(255, 255, 255, 0.7);
+  --color-error-bg:     rgba(226, 75, 74, 0.08);
+  --color-error-border: rgba(226, 75, 74, 0.2);
+  --color-error-text:   #f07070;
+
+  --type-fire:     rgba(255, 140, 60, 0.8);
+  --type-water:    rgba(80, 160, 255, 0.8);
+  --type-grass:    rgba(100, 200, 100, 0.8);
+  --type-electric: rgba(255, 203, 5, 0.8);
+  --type-poison:   rgba(180, 100, 220, 0.8);
+  --type-ghost:    rgba(180, 100, 220, 0.8);
+  --type-rock:     rgba(200, 170, 100, 0.8);
+  --type-ground:   rgba(170, 140, 100, 0.8);
+  --type-normal:   rgba(160, 160, 160, 0.8);
+  --type-fighting: rgba(220, 100, 60, 0.8);
+  --type-flying:   rgba(120, 160, 220, 0.8);
+  --type-psychic:  rgba(240, 80, 140, 0.8);
+  --type-bug:      rgba(140, 190, 60, 0.8);
+  --type-dark:     rgba(100, 80, 60, 0.8);
+  --type-steel:    rgba(160, 180, 200, 0.8);
+  --type-ice:      rgba(120, 210, 230, 0.8);
+  --type-dragon:   rgba(80, 80, 220, 0.8);
+  --type-fairy:    rgba(240, 160, 200, 0.8);
+
+  --font-sans: 'Inter', sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --glow-accent: 0 0 24px rgba(255, 203, 5, 0.25);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 2px; }
